@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DecodeLabs — Frontend Development internship program teaching responsive web layouts and CSS media queries.">
+  <title>DecodeLabs | Responsive Web Layout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav nav-container">
+      <a href="#" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">DecodeLabs</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#requirements" class="nav-link">Requirements</a></li>
+        <li><a href="#demo" class="nav-link">Responsive Demo</a></li>
+        <li><a href="#checklist" class="nav-link">Checklist</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="nav-container hero-content">
+        <p class="eyebrow">Batch 2026 · Industrial Training Kit</p>
+        <h1 class="hero-title">
+          Adapt to any screen<br>
+          <span class="highlight">with Fluidity.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Project 2 is your adaptability phase. Master CSS Media Queries and fluid grids to make pages look beautiful on desktops, tablets, and phones.
+        </p>
+        <div class="hero-buttons">
+          <a href="#requirements" class="btn btn-primary">View Project Brief</a>
+          <a href="#demo" class="btn btn-ghost">See Responsive Demo</a>
+        </div>
+        <div class="stats-container">
+          <div class="stat-box">
+            <span class="stat-value">02</span>
+            <span class="stat-label">Project Phase</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">Fluid</span>
+            <span class="stat-label">Layouts</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Responsive</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <div class="code-box">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="filename">style.css</span>
+          </div>
+          <pre class="code-body"><code><span class="tok-tag">@media</span> (max-width: 768px) {
+  <span class="tok-tag">.grid</span> {
+    grid-template-columns: 1fr;
+  }
+  <span class="tok-tag">.nav-links</span> {
+    flex-direction: column;
+  }
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="nav-container about-grid">
+        <div class="about-text">
+          <p class="section-label">Welcome to the Team 🚀</p>
+          <h2 class="section-title">Fluidity before fixed dimensions.</h2>
+          <p class="section-body">
+            This track isn't about "fixed dimensions" — it's about Fluidity. Before you build complex interactive components, you must master the art of using CSS Media Queries to ensure your design gracefully transitions from desktop monitors to mobile screens.
+          </p>
+          <p class="section-body">
+            By completing this milestone, you are proving you can deliver a professional user experience on any device through pure responsive logic. Let's design a digital foundation that looks perfect everywhere with absolute clarity.
+          </p>
+          <div class="badge-group">
+            <span class="badge">Responsive Design</span>
+            <span class="badge">Media Queries</span>
+            <span class="badge">Fluid Grids</span>
+            <span class="badge">Flexbox Layout</span>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="figure-box">
+            <div class="diagram-box">
+              <div class="diagram-col diagram-dark">
+                <span class="diagram-label">Desktop View</span>
+                <div class="diagram-icon">🖥️</div>
+                <p class="diagram-desc">Large multi-column grid</p>
+              </div>
+              <div class="diagram-arrow">→</div>
+              <div class="diagram-col diagram-light">
+                <span class="diagram-label accent-color">Mobile View</span>
+                <div class="diagram-icon">📱</div>
+                <p class="diagram-desc">Stacked single-column layout</p>
+              </div>
+            </div>
+            <p class="caption">Good responsive design ensures layout changes match the viewport width.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section alt-bg" id="requirements">
+      <div class="nav-container">
+        <div class="section-header">
+          <p class="section-label">Project 2</p>
+          <h2 class="section-title">Responsive Web Layout 📱</h2>
+          <p class="section-body">
+            Build a responsive webpage that works across different screen sizes. Focus on fluid layout structures and media queries.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3 class="card-title">Goal</h3>
+            <p class="card-body">Build a responsive webpage that looks and works well on desktops, tablets, and mobile devices.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📋</div>
+            <h3 class="card-title">Key Requirements</h3>
+            <ul class="card-list">
+              <li>Use CSS media queries</li>
+              <li>Responsive navigation structure</li>
+              <li>Proper fluid spacing and margins</li>
+              <li>Adaptable image and grid elements</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-icon">🛠️</div>
+            <h3 class="card-title">Key Skills</h3>
+            <ul class="card-list">
+              <li>CSS Media Queries</li>
+              <li>Mobile-first CSS methodology</li>
+              <li>Flexible grids and images</li>
+              <li>Flexbox wrapping logic</li>
+            </ul>
+          </div>
+          <div class="card card-highlight">
+            <div class="card-icon">🛡️</div>
+            <h3 class="card-title">Earn Your Badge</h3>
+            <p class="card-body">Complete Project 2 to unlock all future projects. This is the vital bridge to professional development for every intern.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="nav-container">
+        <div class="section-header">
+          <p class="section-label">Interactive Breakpoints</p>
+          <h2 class="section-title">Responsive Design Layouts</h2>
+          <p class="section-body">
+            Below is how layout boxes rearrange themselves depending on the width of the display device.
+          </p>
+        </div>
+
+        <div class="demo-grid-wrapper">
+          <div class="demo-card-box">
+            <div class="device-icon">💻</div>
+            <h3 class="device-title">Desktop Layout</h3>
+            <p class="device-desc">Widths 1024px and wider. Displayed in 3 distinct columns next to each other.</p>
+            <div class="device-layout-preview">
+              <span class="preview-col">Col 1</span>
+              <span class="preview-col">Col 2</span>
+              <span class="preview-col">Col 3</span>
+            </div>
+          </div>
+
+          <div class="demo-card-box">
+            <div class="device-icon">📁</div>
+            <h3 class="device-title">Tablet Layout</h3>
+            <p class="device-desc">Widths 768px to 1023px. Columns wrap, displaying 2 columns and 1 full-width row.</p>
+            <div class="device-layout-preview tablet-preview">
+              <span class="preview-col">Col 1</span>
+              <span class="preview-col">Col 2</span>
+              <span class="preview-col full-width">Col 3 (Stacked)</span>
+            </div>
+          </div>
+
+          <div class="demo-card-box">
+            <div class="device-icon">📱</div>
+            <h3 class="device-title">Mobile Layout</h3>
+            <p class="device-desc">Widths under 768px. All columns collapse into a single vertical stack.</p>
+            <div class="device-layout-preview mobile-preview">
+              <span class="preview-col full-width">Col 1</span>
+              <span class="preview-col full-width">Col 2</span>
+              <span class="preview-col full-width">Col 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="checklist-section alt-bg" id="checklist">
+      <div class="nav-container">
+        <div class="section-header">
+          <p class="section-label">Project 2 · Submission Checklist</p>
+          <h2 class="section-title">Before you submit ✈️</h2>
+        </div>
+        <ul class="checklist-list">
+          <li class="checklist-item">
+            <span class="checklist-icon">✔</span>
+            <div class="checklist-content">
+              <strong class="checklist-term">Media Queries</strong>
+              <span class="checklist-desc">Defined standard breakpoints at 1024px and 768px.</span>
+            </div>
+          </li>
+          <li class="checklist-item">
+            <span class="checklist-icon">✔</span>
+            <div class="checklist-content">
+              <strong class="checklist-term">Viewport</strong>
+              <span class="checklist-desc">Included meta viewport tag in the HTML head.</span>
+            </div>
+          </li>
+          <li class="checklist-item">
+            <span class="checklist-icon">✔</span>
+            <div class="checklist-content">
+              <strong class="checklist-term">Nav Bar</strong>
+              <span class="checklist-desc">Ensured navigation links stack neatly on mobile screens.</span>
+            </div>
+          </li>
+          <li class="checklist-item">
+            <span class="checklist-icon">✔</span>
+            <div class="checklist-content">
+              <strong class="checklist-term">Fluid Elements</strong>
+              <span class="checklist-desc">Used percentage widths and flex/grid instead of fixed pixel sizes.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="nav-container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">&lt;/&gt; DecodeLabs</p>
+        <h2 class="footer-tagline">Build it well — the frontend is the only part of the system the world will ever see.</h2>
+        <p class="footer-batch">Batch 2026 · Frontend Development · Project 2</p>
+      </div>
+      <div class="footer-contact">
+        <p class="contact-title">Get in Touch</p>
+        <ul class="contact-list">
+          <li>
+            <a href="tel:+918933006408" class="contact-link">
+              <span>📞</span> +91 89330 06408
+            </a>
+          </li>
+          <li>
+            <a href="mailto:decodelabs.tech@gmail.com" class="contact-link">
+              <span>✉️</span> decodelabs.tech@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="https://www.decodelabs.tech" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <span>🌐</span> www.decodelabs.tech
+            </a>
+          </li>
+          <li>
+            <span class="contact-link">
+              <span>📍</span> Greater Lucknow, India
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 DecodeLabs. Industrial Training Kit — Batch 2026.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
